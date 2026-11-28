@@ -2,6 +2,10 @@ command_id: 7E5.7ED.221E0E
 test_cases:
 - expected_values:
     EGOLF_HVBAT_T_MAX: 14
+    EGOLF_HVBAT_T_MAX_NO: 2
+  response: 7ED07621E0E03800002
+- expected_values:
+    EGOLF_HVBAT_T_MAX: 14
     EGOLF_HVBAT_T_MAX_NO: 22
   response: 7ED07621E0E03800016
 - expected_values:

@@ -4,8 +4,8 @@ test_cases:
     EGOLF_HVBAT_CELL_51_V: 0.62646
   response: 7ED05621E720A06
 - expected_values:
-    EGOLF_HVBAT_CELL_51_V: 0.74976
-  response: 7ED05621E720BFF
+    EGOLF_HVBAT_CELL_51_V: 0.68726
+  response: 7ED05621E720AFF
 - expected_values:
     EGOLF_HVBAT_CELL_51_V: 0.75122
   response: 7ED05621E720C05
