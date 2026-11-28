@@ -1,8 +1,8 @@
 command_id: 7E6.223E94
 test_cases:
 - expected_values:
-    EGOLF_MOTOR_T: 25.32812
-  response: 7EE05623E940655
+    EGOLF_MOTOR_T: 17.39062
+  response: 7EE05623E940459
 - expected_values:
     EGOLF_MOTOR_T: 35.96875
   response: 7EE05623E9408FE

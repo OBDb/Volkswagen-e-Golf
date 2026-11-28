@@ -1,6 +1,12 @@
 command_id: 710.77A.222A0F|fc=1
 test_cases:
 - expected_values:
+    EGOLF_USE_BAT_CHG: 10
+  response: 77A04622A0F0A
+- expected_values:
+    EGOLF_USE_BAT_CHG: 11
+  response: 77A04622A0F0B
+- expected_values:
     EGOLF_USE_BAT_CHG: 16
   response: 77A04622A0F10
 - expected_values:
