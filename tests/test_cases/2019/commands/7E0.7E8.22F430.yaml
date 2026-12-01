@@ -19,5 +19,8 @@ test_cases:
     EGOLF_WARM_UPS: 59
   response: 7E80462F4303B
 - expected_values:
+    EGOLF_WARM_UPS: 63
+  response: 7E80462F4303F
+- expected_values:
     EGOLF_WARM_UPS: 255
   response: 7E80462F430FF
