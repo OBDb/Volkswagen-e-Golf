@@ -10,6 +10,9 @@ test_cases:
     EGOLF_HVBAT_CELL_SUM_V: 1.24902
   response: 7ED07621E3C0013FC76
 - expected_values:
+    EGOLF_HVBAT_CELL_SUM_V: 1.31519
+  response: 7ED07621E3C00150BA8
+- expected_values:
     EGOLF_HVBAT_CELL_SUM_V: 1.37769
   response: 7ED07621E3C00160BD2
 - expected_values:
