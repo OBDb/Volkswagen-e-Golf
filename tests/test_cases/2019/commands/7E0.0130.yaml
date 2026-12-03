@@ -19,5 +19,8 @@ test_cases:
     WARM_UPS: 63
   response: 7E80341303F
 - expected_values:
+    WARM_UPS: 65
+  response: '7E803413041'
+- expected_values:
     WARM_UPS: 255
   response: 7E8034130FF
