@@ -9,9 +9,9 @@ test_cases:
     EGOLF_HVBAT_T_MAX_NO: 22
   response: 7ED07621E0E03800016
 - expected_values:
-    EGOLF_HVBAT_T_MAX: 19
+    EGOLF_HVBAT_T_MAX: 18
     EGOLF_HVBAT_T_MAX_NO: 1
-  response: 7ED07621E0E04C00001
+  response: 7ED07621E0E04800001
 - expected_values:
     EGOLF_HVBAT_T_MAX: 20
     EGOLF_HVBAT_T_MAX_NO: 1

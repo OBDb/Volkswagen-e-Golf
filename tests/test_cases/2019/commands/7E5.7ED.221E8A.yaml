@@ -1,8 +1,8 @@
 command_id: 7E5.7ED.221E8A
 test_cases:
 - expected_values:
-    EGOLF_HVBAT_CELL_75_V: 0.62036
-  response: 7ED05621E8A09ED
+    EGOLF_HVBAT_CELL_75_V: 0.60986
+  response: 7ED05621E8A09C2
 - expected_values:
     EGOLF_HVBAT_CELL_75_V: 0.74927
   response: 7ED05621E8A0BFD

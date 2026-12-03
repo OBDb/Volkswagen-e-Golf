@@ -4,8 +4,8 @@ test_cases:
     EGOLF_MOTOR_TQ_CALC: 0
   response: 7EE056203080000
 - expected_values:
-    EGOLF_MOTOR_TQ_CALC: -3.5625
-  response: 7EE05620308FFC7
+    EGOLF_MOTOR_TQ_CALC: -9
+  response: 7EE05620308FF70
 - expected_values:
     EGOLF_MOTOR_TQ_CALC: -0.0625
   response: 7EE05620308FFFF

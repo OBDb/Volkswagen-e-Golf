@@ -4,8 +4,8 @@ test_cases:
     EGOLF_MOTOR_TQ_PE: 0
   response: 7EE05623EE90000
 - expected_values:
-    EGOLF_MOTOR_TQ_PE: -0.125
-  response: 7EE05623EE9FFFE
+    EGOLF_MOTOR_TQ_PE: -8.625
+  response: 7EE05623EE9FF76
 - expected_values:
     EGOLF_MOTOR_TQ_PE: -0.0625
   response: 7EE05623EE9FFFF
