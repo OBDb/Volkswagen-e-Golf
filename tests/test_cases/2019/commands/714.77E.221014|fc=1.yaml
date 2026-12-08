@@ -1,8 +1,8 @@
 command_id: 714.77E.221014|fc=1
 test_cases:
 - expected_values:
-    EGOLF_DASH_AAT: 11
-  response: 77E046210147A
+    EGOLF_DASH_AAT: 10
+  response: '77E0462101478'
 - expected_values:
     EGOLF_DASH_AAT: 24
   response: '77E0462101494'

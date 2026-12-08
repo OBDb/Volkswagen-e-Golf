@@ -1,8 +1,8 @@
 command_id: 710.77A.222A09|fc=1
 test_cases:
 - expected_values:
-    EGOLF_BAT_I: 0.199
-  response: 77A07622A09000000C7
+    EGOLF_BAT_I: 0.165
+  response: 77A07622A09000000A5
 - expected_values:
     EGOLF_BAT_I: 0.255
   response: 77A07622A09000000FF
