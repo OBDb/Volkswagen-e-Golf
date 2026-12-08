@@ -489,7 +489,7 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "1E3B"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2017], "from": 2020 },
   "signals": [
-    {"id": "EGOLF_HVBAT_VOLTS", "path": "Battery", "fmt": { "len": 16, "max": 1000, "div": 4, "unit": "volts" }, "name": "HV battery voltage"}
+    {"id": "EGOLF_HVBAT_VOLTS", "path": "Battery", "fmt": { "len": 16, "max": 1000, "div": 4, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "1E3C"}, "freq": 30, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2018], "from": 2020 },
   "signals": [
@@ -497,7 +497,7 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "1E3D"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2017], "from": 2020 },
   "signals": [
-    {"id": "EGOLF_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 200, "min": -200, "mul": -1, "div": 4, "add": 512, "unit": "amps" }, "name": "HV battery current"}
+    {"id": "EGOLF_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 200, "min": -200, "mul": -1, "div": 4, "add": 512, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "1E40"}, "freq": 30, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2018], "from": 2020 },
   "signals": [
