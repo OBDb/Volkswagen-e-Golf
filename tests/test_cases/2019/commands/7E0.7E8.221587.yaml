@@ -10,8 +10,8 @@ test_cases:
     EGOLF_DCDC_HV_V: 320
   response: '7E8056215872800'
 - expected_values:
-    EGOLF_DCDC_HV_V: 353
-  response: 7E8056215872C20
+    EGOLF_DCDC_HV_V: 351.25
+  response: 7E8056215872BE8
 - expected_values:
     EGOLF_DCDC_HV_V: 360.25
   response: 7E8056215872D08

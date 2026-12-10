@@ -1,6 +1,9 @@
 command_id: 710.77A.222AB2|fc=1,f=2017-
 test_cases:
 - expected_values:
+    EGOLF_HVBAT_CAP: 22.532
+  response: 77A07622AB22C020400
+- expected_values:
     EGOLF_HVBAT_CAP: 23.044
   response: 77A07622AB22D020400
 - expected_values:
