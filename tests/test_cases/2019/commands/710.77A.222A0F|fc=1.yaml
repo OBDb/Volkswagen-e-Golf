@@ -13,6 +13,9 @@ test_cases:
     EGOLF_USE_BAT_CHG: 17
   response: 77A04622A0F11
 - expected_values:
+    EGOLF_USE_BAT_CHG: 18
+  response: 77A04622A0F12
+- expected_values:
     EGOLF_USE_BAT_CHG: 19
   response: 77A04622A0F13
 - expected_values:

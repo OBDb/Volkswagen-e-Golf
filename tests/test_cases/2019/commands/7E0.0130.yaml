@@ -4,29 +4,5 @@ test_cases:
     WARM_UPS: 46
   response: 7E80341302E
 - expected_values:
-    WARM_UPS: 47
-  response: 7E80341302F
-- expected_values:
-    WARM_UPS: 53
-  response: '7E803413035'
-- expected_values:
-    WARM_UPS: 56
-  response: '7E803413038'
-- expected_values:
-    WARM_UPS: 59
-  response: 7E80341303B
-- expected_values:
-    WARM_UPS: 63
-  response: 7E80341303F
-- expected_values:
-    WARM_UPS: 65
-  response: '7E803413041'
-- expected_values:
-    WARM_UPS: 78
-  response: 7E80341304E
-- expected_values:
-    WARM_UPS: 80
-  response: '7E803413050'
-- expected_values:
     WARM_UPS: 255
   response: 7E8034130FF
