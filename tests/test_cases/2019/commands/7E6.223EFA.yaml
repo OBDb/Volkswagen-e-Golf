@@ -4,8 +4,8 @@ test_cases:
     EGOLF_MOTOR_V_I: 0
   response: 7EE05623EFA0000
 - expected_values:
-    EGOLF_MOTOR_V_I: -5.5
-  response: 7EE05623EFAFFA8
+    EGOLF_MOTOR_V_I: -10.3125
+  response: 7EE05623EFAFF5B
 - expected_values:
     EGOLF_MOTOR_V_I: -0.6875
   response: 7EE05623EFAFFF5

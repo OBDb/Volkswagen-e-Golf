@@ -1,13 +1,13 @@
 command_id: 7E5.7ED.221E34
 test_cases:
 - expected_values:
+    EGOLF_HVBAT_CELL_V_MIN: 3.54175
+    EGOLF_HVBAT_CELL_V_MIN_NO: 71
+  response: 7ED07621E3438AB0047
+- expected_values:
     EGOLF_HVBAT_CELL_V_MIN: 3.58276
     EGOLF_HVBAT_CELL_V_MIN_NO: 7
   response: 7ED07621E3439530007
-- expected_values:
-    EGOLF_HVBAT_CELL_V_MIN: 3.67578
-    EGOLF_HVBAT_CELL_V_MIN_NO: 69
-  response: 7ED07621E343AD00045
 - expected_values:
     EGOLF_HVBAT_CELL_V_MIN: 3.7478
     EGOLF_HVBAT_CELL_V_MIN_NO: 8
