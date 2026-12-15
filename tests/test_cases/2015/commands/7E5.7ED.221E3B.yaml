@@ -1,8 +1,8 @@
 command_id: 7E5.7ED.221E3B
 test_cases:
 - expected_values:
-    EGOLF_HVBAT_VOLTS: 313.5
-  response: 7ED05621E3B04E6
+    EGOLF_HVBAT_VOLTS: 308.5
+  response: 7ED05621E3B04D2
 - expected_values:
     EGOLF_HVBAT_VOLTS: 318.75
   response: 7ED05621E3B04FB
