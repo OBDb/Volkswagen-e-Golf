@@ -4,5 +4,5 @@ test_cases:
     EGOLF_CLIMATE_T_AFTER_EVAP: 0.999
   response: 7B00462261203
 - expected_values:
-    EGOLF_CLIMATE_T_AFTER_EVAP: 18.648
-  response: 7B00462261238
+    EGOLF_CLIMATE_T_AFTER_EVAP: 19.314
+  response: 7B0046226123A

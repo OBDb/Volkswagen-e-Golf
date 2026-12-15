@@ -4,8 +4,8 @@ test_cases:
     EGOLF_PE_IGBT_W_T: 21.84375
   response: 7EE056246620576
 - expected_values:
-    EGOLF_PE_IGBT_W_T: 32.125
-  response: 7EE056246620808
+    EGOLF_PE_IGBT_W_T: 28.01562
+  response: 7EE056246620701
 - expected_values:
     EGOLF_PE_IGBT_W_T: 39.95312
   response: 7EE0562466209FD
