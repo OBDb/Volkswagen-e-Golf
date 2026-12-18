@@ -10,5 +10,5 @@ test_cases:
     EGOLF_HVBAT_CURRENT: 64
   response: 7ED05621E3D0700
 - expected_values:
-    EGOLF_HVBAT_CURRENT: -129.25
-  response: 7ED05621E3D0A05
+    EGOLF_HVBAT_CURRENT: -200
+  response: 7ED05621E3D0FFE
