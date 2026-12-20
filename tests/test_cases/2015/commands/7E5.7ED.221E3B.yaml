@@ -4,8 +4,8 @@ test_cases:
     EGOLF_HVBAT_VOLTS: 308.5
   response: 7ED05621E3B04D2
 - expected_values:
-    EGOLF_HVBAT_VOLTS: 318.75
-  response: 7ED05621E3B04FB
+    EGOLF_HVBAT_VOLTS: 319.75
+  response: 7ED05621E3B04FF
 - expected_values:
-    EGOLF_HVBAT_VOLTS: 320.75
-  response: 7ED05621E3B0503
+    EGOLF_HVBAT_VOLTS: 320
+  response: 7ED05621E3B0500
