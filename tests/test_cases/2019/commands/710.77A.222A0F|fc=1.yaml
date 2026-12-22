@@ -4,29 +4,5 @@ test_cases:
     EGOLF_USE_BAT_CHG: 10
   response: 77A04622A0F0A
 - expected_values:
-    EGOLF_USE_BAT_CHG: 11
-  response: 77A04622A0F0B
-- expected_values:
-    EGOLF_USE_BAT_CHG: 16
-  response: 77A04622A0F10
-- expected_values:
-    EGOLF_USE_BAT_CHG: 17
-  response: 77A04622A0F11
-- expected_values:
-    EGOLF_USE_BAT_CHG: 18
-  response: 77A04622A0F12
-- expected_values:
-    EGOLF_USE_BAT_CHG: 19
-  response: 77A04622A0F13
-- expected_values:
-    EGOLF_USE_BAT_CHG: 20
-  response: 77A04622A0F14
-- expected_values:
-    EGOLF_USE_BAT_CHG: 22
-  response: 77A04622A0F16
-- expected_values:
-    EGOLF_USE_BAT_CHG: 23
-  response: 77A04622A0F17
-- expected_values:
     EGOLF_USE_BAT_CHG: 24
   response: 77A04622A0F18

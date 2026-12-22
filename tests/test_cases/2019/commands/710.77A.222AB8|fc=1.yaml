@@ -11,6 +11,11 @@ test_cases:
     77A100B622AB8000002
     77A210A00000003AAAA
 - expected_values:
+    EGOLF_HVBAT_KWH: 17.6
+  response: |-
+    77A100B622AB8000002
+    77A21C000000003AAAA
+- expected_values:
     EGOLF_HVBAT_KWH: 18.8
   response: |-
     77A100B622AB8000002
