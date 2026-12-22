@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     EGOLF_HV_INTERLOCK_SRC_I: 7.86621
   response: 7ED056274BC1F77
+- expected_values:
+    EGOLF_HV_INTERLOCK_SRC_I: 7.86719
+  response: 7ED056274BC1F78
