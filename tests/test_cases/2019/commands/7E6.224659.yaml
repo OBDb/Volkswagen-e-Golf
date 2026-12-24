@@ -7,5 +7,5 @@ test_cases:
     EGOLF_MOTOR_RPM_ACT: 959.5
   response: 7EE056246590EFE
 - expected_values:
-    EGOLF_MOTOR_RPM_ACT: 1281
-  response: 7EE056246591404
+    EGOLF_MOTOR_RPM_ACT: 2161.5
+  response: 7EE0562465921C6

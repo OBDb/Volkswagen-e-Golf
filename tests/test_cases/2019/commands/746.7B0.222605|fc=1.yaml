@@ -1,8 +1,8 @@
 command_id: 746.7B0.222605|fc=1
 test_cases:
 - expected_values:
-    EGOLF_CLIMATE_REFRIG_P: 4.6
-  response: 7B00462260517
+    EGOLF_CLIMATE_REFRIG_P: 4.4
+  response: 7B00462260516
 - expected_values:
     EGOLF_CLIMATE_REFRIG_P: 9.8
   response: 7B00462260531

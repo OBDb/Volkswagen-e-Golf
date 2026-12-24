@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     EGOLF_BAT_V_AT_REST: 12.5
   response: 77A04622A1023
+- expected_values:
+    EGOLF_BAT_V_AT_REST: 12.6
+  response: 77A04622A1024
