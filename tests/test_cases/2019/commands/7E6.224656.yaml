@@ -4,8 +4,8 @@ test_cases:
     EGOLF_MOTOR_PWR_PE: 0
   response: 7EE056246560000
 - expected_values:
-    EGOLF_MOTOR_PWR_PE: 3.78125
-  response: 7EE0562465600F2
+    EGOLF_MOTOR_PWR_PE: 15.98438
+  response: 7EE0562465603FF
 - expected_values:
     EGOLF_MOTOR_PWR_PE: -1.76562
   response: 7EE05624656FF8F
