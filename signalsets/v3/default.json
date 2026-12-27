@@ -43,7 +43,7 @@
   "signals": [
     {"id": "EGOLF_HVBAT_CAP_24KWH", "path": "Battery", "fmt": { "len": 16, "max": 3276.75, "mul": 50, "div": 1000, "unit": "kilowattHours" }, "name": "HV battery capacity", "description": "Total possible energy in the high voltage battery"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2AB2"}, "freq": 86400, "filter": { "from": 2017 }, "dbgfilter": { "from": 2020 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2AB2"}, "freq": 86400, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "from": 2020 },
   "signals": [
     {"id": "EGOLF_HVBAT_CAP", "path": "Battery", "fmt": { "len": 16, "max": 131.07, "mul": 2, "div": 1000, "unit": "kilowattHours" }, "name": "HV battery capacity", "description": "Total possible energy in the high voltage battery"}
   ]},
