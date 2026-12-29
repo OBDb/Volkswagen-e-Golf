@@ -10,5 +10,5 @@ test_cases:
     EGOLF_ODO: 65792
   response: '77E06622203010100'
 - expected_values:
-    EGOLF_ODO: 89602
-  response: 77E06622203015E02
+    EGOLF_ODO: 89856
+  response: 77E06622203015F00
