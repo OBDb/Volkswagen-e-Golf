@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22105A
 test_cases:
 - expected_values:
-    EGOLF_BAT_V: 11580
-  response: 7E80562105A0243
+    EGOLF_BAT_V: 11520
+  response: 7E80562105A0240
 - expected_values:
     EGOLF_BAT_V: 11600
   response: 7E80562105A0244
