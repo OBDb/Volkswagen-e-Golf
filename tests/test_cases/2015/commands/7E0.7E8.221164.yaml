@@ -10,5 +10,5 @@ test_cases:
     EGOLF_HVBAT_SOC_DISP: 84.48
   response: '7E8056211642100'
 - expected_values:
-    EGOLF_HVBAT_SOC_DISP: 98.76
-  response: '7E8056211642694'
+    EGOLF_HVBAT_SOC_DISP: 100
+  response: '7E8056211642710'
