@@ -1,8 +1,8 @@
 command_id: 7E5.7ED.221E3D
 test_cases:
 - expected_values:
-    EGOLF_HVBAT_CURRENT: 89.75
-  response: 7ED05621E3D0699
+    EGOLF_HVBAT_CURRENT: 101
+  response: 7ED05621E3D066C
 - expected_values:
     EGOLF_HVBAT_CURRENT: 0.25
   response: 7ED05621E3D07FF
